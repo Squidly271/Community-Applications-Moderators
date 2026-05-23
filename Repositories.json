@@ -1,5 +1,10 @@
 [
 	{
+	    "url": "https://github.com/datbird/opencode-plus",
+	    "name": "OpenCode Plus",
+	    "communication": "email"
+	},
+	{
 		"url": "https://github.com/brq-ae/boltarr-templates",
 		"name": "Brq.ae Repository",
 		"communication": "email"
