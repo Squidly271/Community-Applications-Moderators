@@ -4574,5 +4574,10 @@
 		"url": "https://github.com/ProphetSe7en/unraid-templates",
 		"name": "ProphetSe7en's Repository",
 		"profile": "https://forums.unraid.net/profile/89667-prophetse7en/"
+	},
+	{
+		"url": "https://github.com/Nebur692/claude-code-remote-control-unraid-plugin",
+		"name": "Nebur692's Repository",
+		"profile": "https://forums.unraid.net/profile/65788-nebur692/"
 	}
 ]
