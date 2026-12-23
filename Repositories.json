@@ -1284,16 +1284,6 @@
         "name": "googleg's Repository"
     },
     {
-        "url": "https://github.com/AnimaI/unraid-templates",
-        "profile": "https://forums.unraid.net/profile/126104-d0ooo/",
-        "name": "d0ooo's Repository"
-    },
-    {
-        "url": "https://github.com/TorBox-App/unraid-templates",
-        "profile": "https://forums.unraid.net/profile/247536-wamy/",
-        "name": "Wamy's Repository"
-    },
-    {
         "url": "https://github.com/dkeners/unraid-templates",
         "profile": "https://forums.unraid.net/profile/287661-dkeners/",
         "name": "dkeners' Repository"
@@ -1444,11 +1434,6 @@
         "name": "logan23's Repository"
     },
     {
-        "url": "https://github.com/damongolding/immich-kiosk-unraid",
-        "profile": "https://forums.unraid.net/profile/285555-damongolding/",
-        "name": "DamonGolding's Repository"
-    },
-    {
         "url": "https://github.com/oromis995/UnraidKoboldCpp",
         "profile": "https://forums.unraid.net/profile/108450-oromis95/",
         "name": "oromis95's Repository"
@@ -1514,11 +1499,6 @@
         "name": "sam10155's Repository"
     },
     {
-        "url": "https://github.com/swiss01/unraid-templates",
-        "profile": "https://forums.unraid.net/profile/96834-swiss01/",
-        "name": "swiss01's Repository"
-    },
-    {
         "url": "https://github.com/ltdstudio/MoviePilot_unraid_CA",
         "profile": "https://forums.unraid.net/profile/284198-doudou1234/",
         "name": "doudou1234's Repository"
@@ -1526,11 +1506,6 @@
     {
         "url": "https://github.com/NSPManager/NSPanelManager",
         "name": "NSPManager's Repository"
-    },
-    {
-        "url": "https://github.com/xshatterx/Seraphys",
-        "profile": "https://forums.unraid.net/profile/275245-seraphys/",
-        "name": "Seraphys' Repository"
     },
     {
         "url": "https://github.com/JourneyDocker/unraid-templates",
@@ -1609,11 +1584,6 @@
         }
     },
     {
-        "url": "https://github.com/undead-reaper/unraid-templates",
-        "profile": "https://forums.unraid.net/profile/283186-dharam-soni/",
-        "name": "Dharam Soni's Repository"
-    },
-    {
         "url": "https://github.com/masterjb/unraid-templates",
         "profile": "https://forums.unraid.net/profile/124596-human-126094/",
         "name": "Human-126094's Repository"
@@ -1668,11 +1638,6 @@
         "profile": "https://forums.unraid.net/profile/118010-bmartino1/",
         "name": "bmartino1's Repository",
         "communication": "email"
-    },
-    {
-        "url": "https://github.com/jcesclapez/unraid-templates",
-        "profile": "https://forums.unraid.net/profile/280038-darklesc/",
-        "name": "Darklesc's Repository"
     },
     {
         "url": "https://github.com/Aquillacomputingsystem/unraid-templetes",
@@ -1900,11 +1865,6 @@
     "url": "https://github.com/Unknowncall/adsb-unraid-templates",
     "profile": "https://forums.unraid.net/profile/206238-unknowncall/",
     "name": "Unknowncall's Repository"
-  },
-  {
-    "url": "https://github.com/J000K3R/unraid-templates",
-    "profile": "https://forums.unraid.net/profile/127281-j000k3r/",
-    "name": "J000K3R's Repository"
   },
   {
     "url": "https://github.com/JW-CH/unraid-templates",
@@ -4467,11 +4427,6 @@
     }
   },
   {
-    "url": "https://github.com/0neTX/UnRAID_Template",
-    "profile": "https://forums.unraid.net/profile/161660-onetx/",
-    "name": "onetx's Repository"
-  },
-  {
     "url": "https://github.com/disbedan015/nadekobotv4-unraid",
     "profile": "https://forums.unraid.net/profile/115097-disbedan015/",
     "name": "disbedan015's Repository"
@@ -4504,11 +4459,6 @@
     "url": "https://github.com/rezo552/unraid-ltfs/",
     "profile": "https://forums.unraid.net/profile/271555-rezo552/",
     "name": "ReZo552's Repository"
-  },
-  {
-    "url": "https://github.com/dgongut/UnRAID-Templates",
-    "profile": "https://forums.unraid.net/profile/250140-dgongut/",
-    "name": "dgongut's Repository"
   },
   {
     "url": "https://github.com/jcoker85/UnraidTemplates",
