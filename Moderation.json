@@ -2169,5 +2169,9 @@
   },
   "https://raw.githubusercontent.com/dlandon/cache_dirs/master/dynamix.cache.dirs.plg": {
     "RemoveFromCA": true
+  },
+  "https://raw.githubusercontent.com/jcofer555/vm-backup-and-restore/main/plugin/vm-backup-and-restore.plg": {
+    "Deprecated": true,
+    "ModeratorComment": "The author has ended development of this plugin and its repository is no longer available, so there will be no more updates or fixes."
   }
 } 
